@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EightPlayPoker</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <main>
+        <div class="table-and-seats">
+            <img class="table-img" src="/assets/Table.png" alt="poker-table-img">
+            <div class="pot-info">
+                <p class="pot-label">Pot:</p>
+            </div>
+            <div id="seating"></div>
+        </div>
+
+        <div id="player-info-window">
+            <div class="window">
+                <div class="player-inputs">
+                    <input class="name-player-box" id="player-name" type="text" placeholder="Your name" required>
+                    <input class="set-chips-box" id="player-chips" type="number" placeholder="Chips" min="1" required>
+                </div>
+                <div class="window-buttons">
+                    <button class="window-close" onClick="closePlayerWindow()">Cancel</button>
+                    <button class="player-info-confirm" onClick="confirmAddPlayer()">Confirm</button>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="action-panel">
+            <div class="button-grid">
+                <button class="action-button" id="bet-button"></button>
+                <div class="fraction-grid">
+                    <button class="pot-fraction" id="pot-third"></button>
+                    <button class="pot-fraction" id="pot-half"></button>
+                    <button class="pot-fraction" id="pot-twothird"></button>
+                    <button class="pot-fraction" id="pot-full"></button>
+                </div>
+                <button class="action-button" id="fold-button"></button>
+                <button class="action-button" id="call-button"></button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

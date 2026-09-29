@@ -1,0 +1,8 @@
+GAME VISION:
+
+When game begins, 8 player cards are places around the table for players to pick their seat. An add (player) button
+in each card when pressed leads to a pop up to enter player name and their starting amount.
+At least 2 players are required, and so 1 player cannot attempt to begin the game as begin button will not appear or
+be seen as inactive until another player is added.
+Blinds can be set before round begins via a "set blinds" button, else results to default which is 5 & 10.
+Dealer is set at random.

@@ -1,0 +1,269 @@
+body {
+    margin: 0;
+    overflow: hidden;
+}
+
+main,
+.table-img,
+#seating,
+.add-player-button,
+#player-info-window,
+.close-label,
+.confirm-label {
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+
+main {
+    position: fixed;
+    transform: scale(1);
+    width: 188px;
+    height: 150px;
+    background-color: rgb(19, 70, 23);
+    image-rendering: pixelated;
+}
+
+.table-and-seats {
+    position: relative;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    width: 120px;
+    height: 90px;
+    display: block;
+}
+
+.table-img {
+    position: relative;
+    z-index: 10;
+    justify-self: center;
+
+}
+
+.pot-info {
+    position: relative;
+    transform: translate(0, -120%);
+    justify-self: center;
+    font-size: xx-small;
+    z-index: 15;
+}
+
+.pot-label {
+    z-index: 15;
+}
+
+#seating {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.seat {
+    position: absolute;
+    width: 24px;
+    height: 21px;
+    background-image: url(/assets/PlayerTag.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#seat-1 {
+    top: 5%;
+    left: 25%;
+}
+
+#seat-2 {
+    top: 5%;
+    right: 25%;
+}
+
+#seat-3 {
+    top: 25%;
+    right: 2%;
+}
+
+#seat-4 {
+    bottom: 25%;
+    right: 2%;
+}
+
+#seat-5 {
+    bottom: 5%;
+    right: 25%;
+}
+
+#seat-6 {
+    left: 25%;
+    bottom: 5%;
+}
+
+#seat-7 {
+    bottom: 25%;
+    left: 2%;
+}
+
+#seat-8 {
+    top: 25%;
+    left: 2%
+}
+
+.player-info {
+    position: relative;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    font-size: 5px;
+    justify-self: center;
+    top: 10%;
+}
+
+
+.add-player-button {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background-image: url(/assets/AddRemovePlayers.png);
+    background-repeat: no-repeat;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+
+#player-info-window {
+    visibility: hidden;
+    position: absolute;
+    width: 136px;
+    height: 86px;
+    background-image: url(/assets/Window.png);
+    background-repeat: no-repeat;
+    z-index: 100;
+}
+
+#player-info-window.open {
+    visibility: visible;
+}
+
+.window {
+    position: relative;
+    padding: 10px;
+    display: grid;
+    grid-template-rows: 40px 20px;
+    row-gap: 5px;
+    font-size: 10px;
+}
+
+.player-inputs {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    row-gap: 2px;
+    justify-self: center;
+}
+
+input {
+    text-align: center;
+    font-size: 10px;
+    color: aliceblue;
+    border-radius: 50px;
+    background-color: transparent;
+    border-style: solid;
+    border-color: rgb(37, 37, 37);
+    border-width: 1px;
+
+}
+
+.window-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 5px;
+    text-align: center;
+    justify-self: center;
+}
+
+
+.close-label,
+.confirm-label {
+    position: inherit;
+    display: inline-block;
+}
+
+.name-player-box,
+.set-chips-box {
+    display: inline-block;
+    width: 100px;
+}
+
+.window-close,
+.player-info-confirm {
+    width: 47px;
+    background-image: url(/assets/Confirm.png);
+    background-repeat: no-repeat;
+    background-color: transparent;
+    border: none;
+    justify-content: center;
+}
+
+.action-panel {
+    visibility: hidden;
+    position: absolute;
+    top: 15%;
+    width: 40px;
+    height: 84px;
+    background-image: url(/assets/ActionPanel.png);
+}
+
+.button-grid {
+    display: grid;
+    grid-template-rows: 10px 10px 10px 10px;
+    grid-template-columns: 40px;
+    row-gap: 2px;
+
+    position: absolute;
+    transform: translate(-48%, -50%);
+    top: 70%;
+    left: 50%;
+}
+
+.action-button,
+.pot-fraction {
+    display: inline-flex;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.action-button {
+    width: 31px;
+    height: 10px;
+    justify-self: center;
+
+}
+
+.pot-fraction {
+    display: inline-block;
+    margin: 0;
+    background-image: url(/assets/Fraction.png);
+}
+
+.fraction-grid {
+    display: grid;
+    grid-template-columns: 9px 9px 9px 9px;
+    column-gap: 0.25px;
+
+    justify-content: center;
+}
+
+#bet-button {
+    background-image: url(/assets/Bet.png);
+}
+
+#call-button {
+    background-image: url(/assets/Call.png);
+}
+
+#fold-button {
+    background-image: url(/assets/Fold.png);
+}
